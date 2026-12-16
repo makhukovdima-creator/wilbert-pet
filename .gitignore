@@ -1,0 +1,20 @@
+# build
+build-manual/
+.gradle/
+app/build/
+*.apk
+*.aab
+*.idsig
+
+# local and secrets
+local.properties
+debug.keystore
+*.jks
+*.keystore
+
+# IDE and OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

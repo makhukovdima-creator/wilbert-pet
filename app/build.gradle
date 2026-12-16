@@ -1,0 +1,30 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.makhukov.wilbert'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.makhukov.wilbert"
+        minSdk 26
+        targetSdk 33
+        versionCode 20
+        versionName "0.20"
+    }
+
+    buildTypes {
+        debug {
+            applicationIdSuffix ""
+        }
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
